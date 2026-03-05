@@ -1,0 +1,162 @@
+body{
+margin:0;
+background:#050505;
+font-family:Exo;
+color:white;
+overflow-x:hidden;
+}
+
+/* THREE BG */
+
+#bg{
+position:fixed;
+top:0;
+left:0;
+z-index:-1;
+}
+
+/* LOADER */
+
+#loader{
+position:fixed;
+width:100%;
+height:100vh;
+background:black;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+z-index:999;
+}
+
+.loader-bar{
+width:0;
+height:5px;
+background:#00ff9f;
+animation:load 3s forwards;
+}
+
+@keyframes load{
+to{width:300px;}
+}
+
+/* NAV */
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 40px;
+}
+
+nav ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+.logo{
+font-family:Orbitron;
+font-size:22px;
+}
+
+.logo span{
+color:#00ff9f;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+.hero h1{
+font-family:Orbitron;
+font-size:48px;
+}
+
+.hero p{
+font-size:20px;
+color:#00ff9f;
+}
+
+/* BUTTONS */
+
+button{
+padding:12px 28px;
+border:none;
+cursor:pointer;
+margin:10px;
+font-size:16px;
+}
+
+.primary{
+background:#00ff9f;
+color:black;
+box-shadow:0 0 20px #00ff9f;
+}
+
+.secondary{
+background:transparent;
+border:1px solid #00d9ff;
+color:#00d9ff;
+}
+
+/* GLASS */
+
+.glass{
+backdrop-filter:blur(10px);
+background:rgba(255,255,255,0.05);
+padding:40px;
+margin:60px;
+border-radius:10px;
+}
+
+/* SKILLS */
+
+.skill{
+margin:20px 0;
+}
+
+.bar{
+background:#111;
+height:8px;
+}
+
+.progress{
+background:#00ff9f;
+height:8px;
+width:0;
+}
+
+/* MODULES */
+
+.modules{
+padding:80px;
+}
+
+.module{
+background:#0d0d0d;
+padding:20px;
+margin:20px 0;
+border-left:3px solid #00d9ff;
+}
+
+/* CONTACT */
+
+.contact{
+padding:80px;
+}
+
+input,textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+background:#111;
+border:1px solid #00d9ff;
+color:white;
+}
